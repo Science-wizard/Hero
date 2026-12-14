@@ -1,5 +1,37 @@
 # Hero
-Being a quint essential hero 
+Being a quint essential hero
+
+---
+
+## The Built Site — THE GENTLEMAN
+
+The full interactive experience described below is implemented as a React + TypeScript + Vite + Tailwind CSS site (Framer Motion animations, Lucide icons, all progress persisted in `localStorage` — no account needed).
+
+**Run it**
+
+```bash
+npm install
+npm run dev      # local development
+npm run build    # production build into docs/ (GitHub Pages: main branch, /docs folder)
+npm run preview  # preview the production build
+```
+
+**Rooms of the house**
+
+| Route | Experience |
+|---|---|
+| `#/` | Homepage — cinematic hero, philosophy, the seven pillars, practice rooms |
+| `#/pillars` · `#/pillar/:id` | All seven pillars with curriculum, mistakes, exercises & reflections |
+| `#/library` | The Gentleman's Library — 12 books, search, filter, reading status |
+| `#/challenge` | The 30-Day Challenge with progress ring |
+| `#/assessment` | 28-question assessment across the seven dimensions |
+| `#/experiences` | The Atelier — Conversation Room, Emotional Mirror, Style Studio & wardrobe, Intellectual Observatory (**primary focus: Romantic Depth, Pillar VI**) |
+| `#/daily` | The Daily Gentleman — morning / day / evening rituals |
+| `#/dashboard` | Progress rings, personal journal, and your editable Gentleman's Code |
+
+> *"Become someone whose company is a privilege."*
+
+---
 
 
 # THE GENTLEMAN
